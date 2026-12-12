@@ -3,16 +3,12 @@
 
 <!-- Source: .ruler/AGENTS.md -->
 
-# ushso
+# USHSO
 
-Production United States Health Systems Observatory. Read README.md, docs/ARCHITECTURE.md, docs/EVALUATION.md, and the relevant release documents. Runtime work also requires /home/plumbob/.codex/memories/plumbob-server/ushso-prod.md.
+Ground metadata in sources. Keep search projections advisory, disabled features off and failed, blocked, unavailable or unresolved outcomes distinct. Verify access, authorization, schema, joins and fitness separately from listing.
 
-- Use Node 22.15 or newer and the committed npm lockfile.
-- Checks: `npm test`, `npm run build`, and `npm run cf:dry-run`. Scope checks to the changed behavior; cf:deploy is a production mutation.
-- Preserve evidence-bound source metadata and non-authoritative search projections.
-- Catalog membership does not prove payload access, authorization, schema, join compatibility, or fitness.
-- Preserve typed failed, blocked, unavailable, and unresolved outcomes and current disabled-feature boundaries.
+Apply [evaluation](docs/EVALUATION.md) and [release checks](docs/CLOUDFLARE_GO_LIVE.md). `npm run cf:dry-run` checks local artifacts. Verify the serving revision for runtime claims. Production changes require explicit scope.
 
-## Instruction maintenance
+Use Node 22.15+ and the npm lockfile. Run `npm test` and `npm run build` as applicable. Read the architecture and host production notes before runtime changes.
 
-Edit .ruler/AGENTS.md and preview/sync with the Ruler Codex wrapper.
+Edit `.ruler/AGENTS.md` and sync `AGENTS.md`.
